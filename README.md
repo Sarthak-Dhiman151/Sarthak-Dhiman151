@@ -14,7 +14,7 @@
 <h2 align="center">FEATURED PROJECTS</h2>
 
 <p align="center">
-  <samp>Building ideas. Exploring possibilities. Reaching new heights.</samp>
+  <samp>Building fun ideas. Exploring possibilities.</samp>
 </p>
 
 <table>
