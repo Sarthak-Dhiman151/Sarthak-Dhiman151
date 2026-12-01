@@ -9,6 +9,20 @@
 
 ---
 
+
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> Generative AI & LLMs
+<p align="left">
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LlamaIndex-000000?style=flat-square&logo=llamaindex&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Transformers-FF6B35?style=flat-square&logo=huggingface&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/RAG%20Pipelines-6A0DAD?style=flat-square&logo=openai&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LoRA%2FQLoRA-0057A8?style=flat-square&logo=weightsandbiases&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Sentence--Transformers-8E24AA?style=flat-square&logo=python&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/GPT--4%2FClaude%2FGemini-412991?style=flat-square&logo=openai&logoColor=white&labelColor=0A0A0A" />
+</p>
+
+
 <!-- FEATURED PROJECTS -->
 
 <h2 align="center">FEATURED PROJECTS</h2>
