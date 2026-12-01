@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="hrtc-bus.svg" alt="Pixel HRTC bus driving through mountains" width="800">
+</p>
 
 <!-- INTRODUCTION -->
 
