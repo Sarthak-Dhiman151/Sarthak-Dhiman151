@@ -1,18 +1,15 @@
 
-<!-- ============================================ -->
-<!-- SECTION 1: INTRODUCTION / TYPING ANIMATION -->
-<!-- ============================================ -->
+<!-- INTRODUCTION -->
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&duration=2000&pause=1000&color=942DF7&center=true&vCenter=true&width=435&lines=Hi!+I+am+Sarthak" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&duration=2000&pause=1000&color=942DF7&center=true&vCenter=true&width=435&lines=Hi!+I+am+Sarthak" alt="Typing SVG">
   </a>
 </p>
 
+---
 
-<!-- ============================================ -->
-<!-- SECTION 2: FEATURED PROJECTS -->
-<!-- ============================================ -->
+<!-- FEATURED PROJECTS -->
 
 <h2 align="center">FEATURED PROJECTS</h2>
 
@@ -21,86 +18,64 @@
 </p>
 
 <table>
-  <tr>
+<tr>
+<td width="50%" valign="top">
 
-    <!-- PROJECT 1: GHUMIGHUMI -->
-    <td width="50%" valign="top">
+<h3>01 / GhumiGhumi</h3>
 
-      <h3>01. GhumiGhumi</h3>
+<p><code>ANDROID</code> <code>TRAVEL</code> <code>EXPLORATION</code></p>
 
-      <sub>ANDROID / TRAVEL / EXPLORATION</sub>
+<p>An offline-first travel guide designed to make discovering destinations and exploring new places easier.</p>
 
-      <p>
-        An offline-first travel guide designed to make discovering
-        destinations and exploring new places easier.
-      </p>
+<p><strong>FOCUS</strong></p>
 
-      <b>Focus</b>
-      <ul>
-        <li>Destination discovery</li>
-        <li>Offline-first experience</li>
-        <li>Travel exploration</li>
-      </ul>
+<ul>
+<li>Destination discovery</li>
+<li>Offline-first experience</li>
+<li>Travel exploration</li>
+</ul>
 
-      <a href="https://github.com/Sarthak-Dhiman151/GhumiGhumi">
-        View Repository →
-      </a>
+<a href="https://github.com/Sarthak-Dhiman151/GhumiGhumi">VIEW REPOSITORY →</a>
 
-    </td>
+</td>
+<td width="50%" valign="top">
 
+<h3>02 / Strimer</h3>
 
-    <!-- PROJECT 2: STRIMER -->
-    <td width="50%" valign="top">
+<p><code>NEXT.JS</code> <code>TYPESCRIPT</code> <code>SUPABASE</code></p>
 
-      <h3>02. Strimer</h3>
+<p>A student-focused college review and community platform built around authentic student experiences.</p>
 
-      <sub>NEXT.JS / TYPESCRIPT / SUPABASE</sub>
+<p><strong>FOCUS</strong></p>
 
-      <p>
-        A student-focused college review and community platform
-        built around authentic student experiences.
-      </p>
+<ul>
+<li>College reviews</li>
+<li>Student communities</li>
+<li>Verified experiences</li>
+</ul>
 
-      <b>Focus</b>
-      <ul>
-        <li>College reviews</li>
-        <li>Student communities</li>
-        <li>Verified experiences</li>
-      </ul>
+<a href="https://github.com/Sarthak-Dhiman151/strimer">VIEW REPOSITORY →</a>
 
-      <a href="https://github.com/Sarthak-Dhiman151/strimer">
-        View Repository →
-      </a>
-
-    </td>
-
-  </tr>
+</td>
+</tr>
 </table>
 
 <p align="center">
-  <sub>THE JOURNEY CONTINUES.</sub>
+  <samp>THE JOURNEY CONTINUES.</samp>
 </p>
 
+---
 
-<!-- ============================================ -->
-<!-- SECTION 3: GITHUB CONTRIBUTION GRAPH -->
-<!-- ============================================ -->
+<!-- CONTRIBUTION GRAPH -->
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Sarthak-Dhiman151/Sarthak-Dhiman151/output/pacman-contribution-graph-dark.svg">
+<h2 align="center">CONTRIBUTION TRAIL</h2>
 
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Sarthak-Dhiman151/Sarthak-Dhiman151/output/pacman-contribution-graph.svg">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarthak-Dhiman151/Sarthak-Dhiman151/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sarthak-Dhiman151/Sarthak-Dhiman151/output/pacman-contribution-graph.svg">
+    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Sarthak-Dhiman151/Sarthak-Dhiman151/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
 
-  <img
-    alt="Pacman contribution graph"
-    src="https://raw.githubusercontent.com/Sarthak-Dhiman151/Sarthak-Dhiman151/output/pacman-contribution-graph.svg">
-</picture>
-
-
-<!-- ============================================ -->
-<!-- END OF PROFILE README -->
-<!-- ============================================ -->
+---
