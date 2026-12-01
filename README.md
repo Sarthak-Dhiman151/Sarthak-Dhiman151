@@ -12,7 +12,9 @@
 ---
 
 
-### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> Generative AI & LLMs
+
+### Generative AI & LLMs
+
 <p align="left">
   <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0A0A0A" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0A0A0A" />
@@ -23,6 +25,57 @@
   <img src="https://img.shields.io/badge/Sentence--Transformers-8E24AA?style=flat-square&logo=python&logoColor=white&labelColor=0A0A0A" />
   <img src="https://img.shields.io/badge/GPT--4%2FClaude%2FGemini-412991?style=flat-square&logo=openai&logoColor=white&labelColor=0A0A0A" />
 </p>
+
+### Local LLMs & Inference
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LM%20Studio-5865F2?style=flat-square&logo=lmstudio&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/llama.cpp-000000?style=flat-square&logo=meta&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/vLLM-5D3FD3?style=flat-square&logo=python&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LocalAI-222222?style=flat-square&logo=localai&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Jan-6C63FF?style=flat-square&logo=jan&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Open%20WebUI-202020?style=flat-square&logo=openwebui&logoColor=white&labelColor=0A0A0A" />
+</p>
+
+### Open-Source Models
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Llama-0467DF?style=flat-square&logo=meta&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Mistral-FF7000?style=flat-square&logo=mistral&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Qwen-5B5BD6?style=flat-square&logo=alibabacloud&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Phi-0078D4?style=flat-square&logo=microsoft&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/StableLM-6E56CF?style=flat-square&logo=stabilityai&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Sarvam_AI-000000?style=flat-square&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/AI4Bharat-FF9933?style=flat-square&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Bhashini-138808?style=flat-square&logoColor=white&labelColor=0A0A0A" />
+</p>
+
+### AI Image Generation & Workflows
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ComfyUI-202020?style=flat-square&logo=comfyui&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Stable%20Diffusion-8A2BE2?style=flat-square&logo=stabilityai&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/FLUX-5B4BDB?style=flat-square&logo=blackforestlabs&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Automatic1111-333333?style=flat-square&logo=github&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/ControlNet-FF6F00?style=flat-square&logo=opencv&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LoRA-8E24AA?style=flat-square&logo=huggingface&logoColor=white&labelColor=0A0A0A" />
+</p>
+
+### AI Development & Agents
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Windsurf-00A6FF?style=flat-square&logo=codeium&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Cline-5C5CFF?style=flat-square&logo=visualstudiocode&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/CrewAI-000000?style=flat-square&logo=crewai&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/MCP-6A0DAD?style=flat-square&logo=anthropic&logoColor=white&labelColor=0A0A0A" />
+</p>
+
 
 
 <!-- FEATURED PROJECTS -->
