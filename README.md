@@ -16,7 +16,7 @@
 
 
 
-### Generative AI & 
+### Generative AI & LLMs
 
 <p align="left">
   <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0A0A0A" />
