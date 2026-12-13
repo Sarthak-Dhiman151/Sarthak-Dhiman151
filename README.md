@@ -80,9 +80,6 @@
 </p>
 
 
-
-<!-- FEATURED PROJECTS -->
-
 <h2 align="center">FEATURED PROJECTS</h2>
 
 <p align="center">
